@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharad weds Sakshi | Wedding Invitation</title>
+    <meta name="description" content="You are warmly invited to join the wedding celebrations of Sharad Kumar Saini and Sakshi Gupta. 6th July 2026 at Emerald Garden Club, Jaipur.">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sharad weds Sakshi | Wedding Invitation">
+    <meta property="og:description" content="You are warmly invited to join the wedding celebrations of Sharad Kumar Saini and Sakshi Gupta.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Cormorant+Upright:wght@300;400;500;600;700&family=Gotu&family=Yaldevi:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Music Toggle Button -->
+    <button id="music-toggle" class="music-btn" aria-label="Toggle Music">
+        <svg id="music-icon-play" class="music-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18V5l12-2v13"/>
+            <circle cx="6" cy="18" r="3"/>
+            <circle cx="18" cy="16" r="3"/>
+        </svg>
+        <svg id="music-icon-pause" class="music-icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18V5l12-2v13"/>
+            <circle cx="6" cy="18" r="3"/>
+            <circle cx="18" cy="16" r="3"/>
+            <line x1="1" y1="1" x2="23" y2="23" stroke-width="3"/>
+        </svg>
+    </button>
+
+    <!-- Floating Petals Container -->
+    <div id="petals-container" class="petals-container"></div>
+
+    <!-- ============ SPLASH OVERLAY ============ -->
+    <div id="splash-overlay" class="splash-overlay">
+        <img src="assets/backgrounds/couple-art.png" alt="" class="splash-couple-art" aria-hidden="true">
+        <!-- Sparkle particles canvas -->
+        <canvas id="sparkle-canvas" class="sparkle-canvas"></canvas>
+        <div class="splash-content">
+            <p class="splash-subtitle splash-stagger splash-stagger-1">You are cordially invited to the wedding of</p>
+            <h1 class="splash-names splash-stagger splash-stagger-2">Sharad <span class="splash-amp">&</span> Sakshi</h1>
+            <p class="splash-date splash-stagger splash-stagger-3">6th July 2026 · Jaipur</p>
+            <button id="open-invite-btn" class="open-invite-btn splash-stagger splash-stagger-4">
+                <span>Open Invitation</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                    <path d="M6 9l6 6 6-6"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- ============ MAIN CONTENT ============ -->
+    <main id="main-content" class="main-content hidden-initially">
+
+        <!-- ===== SECTION: HERO ===== -->
+        <section id="hero" class="section hero-section">
+            <div class="ornament-top"></div>
+            <div class="hero-content">
+                <p class="hero-blessing" data-animate="fade-down" data-animate-delay="1">
+                    ॥ श्री गणेशाय नमः ॥
+                </p>
+                <p class="hero-blessing-english" data-animate="fade-up" data-animate-delay="2">
+                    With the heavenly blessings of late grandparents
+                </p>
+                <p class="hero-blessing-names" data-animate="fade-up" data-animate-delay="3">
+                    Late Shri. Ram Swaroop Ji Saini & Smt. Shakuntala Devi
+                </p>
+                <div class="hero-names-container" data-animate="scale-up" data-animate-delay="4">
+                    <h1 class="hero-groom-name">Sharad</h1>
+                    <div class="hero-ampersand-container">
+                        <div class="hero-ampersand-line"></div>
+                        <span class="hero-ampersand">&</span>
+                        <div class="hero-ampersand-line"></div>
+                    </div>
+                    <h1 class="hero-bride-name">Sakshi</h1>
+                </div>
+                <p class="hero-tagline" data-animate="fade-up" data-animate-delay="5">are getting married</p>
+                <div class="hero-date-badge" data-animate="zoom-in" data-animate-delay="6">
+                    <span class="hero-date-day">Monday</span>
+                    <span class="hero-date-number">06</span>
+                    <span class="hero-date-month">July 2026</span>
+                </div>
+            </div>
+            <div class="ornament-bottom"></div>
+        </section>
+
+        <!-- ===== SECTION: COUPLE PHOTO GALLERY ===== -->
+        <section id="couple" class="section couple-section">
+            <div class="section-ornament" data-animate="rotate-in"></div>
+            <h2 class="section-title" data-animate="fade-down">Our Journey Together</h2>
+            <p class="section-subtitle" data-animate="fade-up" data-animate-delay="1">Two souls, one beautiful journey</p>
+            <div class="couple-gallery">
+                <div class="couple-photo-card main-photo" data-animate="scale-up">
+                    <div class="photo-frame">
+                        <img src="assets/photos/a5732f2f-2d66-4987-9442-d94c666b3374.jpg" alt="Sharad and Sakshi together" loading="lazy">
+                    </div>
+                </div>
+                <div class="couple-photo-card side-photo" data-animate="fade-left" data-animate-delay="2">
+                    <div class="photo-frame">
+                        <img src="assets/photos/7be579a4-28da-498f-9919-f612631ea6f1.jpg" alt="Sharad and Sakshi on a mountain" loading="lazy">
+                    </div>
+                </div>
+                <div class="couple-photo-card side-photo" data-animate="fade-right" data-animate-delay="3">
+                    <div class="photo-frame">
+                        <img src="assets/photos/03501c1a-3a77-4465-b2ce-2418215e8e52.jpg" alt="Sharad and Sakshi at an event" loading="lazy">
+                    </div>
+                </div>
+            </div>
+            <div class="couple-names-block" data-animate="flip-up" data-animate-delay="2">
+                <div class="couple-name-card">
+                    <span class="couple-label">The Groom</span>
+                    <h3 class="couple-name">Sharad Kumar Saini</h3>
+                    <p class="couple-family-info">
+                        Beloved son of Mr. Om Prakash Saini & Ms. Mamta Kataria<br>
+                        Beloved brother of Bal Krishan
+                    </p>
+                </div>
+                <div class="couple-heart">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="36" height="36">
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                    </svg>
+                </div>
+                <div class="couple-name-card">
+                    <span class="couple-label">The Bride</span>
+                    <h3 class="couple-name">Sakshi Gupta</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SECTION: COUNTDOWN ===== -->
+        <section id="countdown" class="section countdown-section">
+            <div class="countdown-bg-pattern"></div>
+            <h2 class="section-title light" data-animate="fade-down">Counting Down To</h2>
+            <p class="section-subtitle light" data-animate="fade-up" data-animate-delay="1">The most special day of our lives</p>
+            <div class="countdown-timer" id="countdown-timer" data-animate="scale-up" data-animate-delay="2">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">00</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">00</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">00</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">00</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SECTION: FESTIVITIES TIMELINE ===== -->
+        <section id="festivities" class="section festivities-section">
+            <div class="section-ornament" data-animate="rotate-in"></div>
+            <h2 class="section-title" data-animate="fade-down">Wedding Festivities</h2>
+            <p class="section-subtitle" data-animate="fade-up" data-animate-delay="1">Three days of love, laughter & celebration</p>
+
+            <!-- Day 1 -->
+            <div class="day-block" data-animate="fade-left" data-animate-delay="1">
+                <div class="day-header">
+                    <div class="day-date-badge">
+                        <span class="day-num">04</span>
+                        <span class="day-month">July</span>
+                        <span class="day-year">2026</span>
+                    </div>
+                    <h3 class="day-title">Pre-Wedding Festivities</h3>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">7:00 AM</span>
+                            <h4>Tel Function</h4>
+                            <p>The sacred anointing ceremony</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">8:30 AM</span>
+                            <h4>Chaak Function</h4>
+                            <p>Traditional wedding ritual</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">1:00 PM</span>
+                            <h4>Haldi & Mehendi Ceremony</h4>
+                            <p>Colors of joy and beautiful patterns</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">2:00 PM</span>
+                            <h4>Mahila Sangeet</h4>
+                            <p>Musical celebration with songs & dance</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">4:00 PM</span>
+                            <h4>Bhaat Function</h4>
+                            <p>Traditional gifting ceremony</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">7:00 PM</span>
+                            <h4>Pritibhoj</h4>
+                            <p>Grand dinner & festivities</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 2 -->
+            <div class="day-block" data-animate="fade-right" data-animate-delay="1">
+                <div class="day-header">
+                    <div class="day-date-badge">
+                        <span class="day-num">05</span>
+                        <span class="day-month">July</span>
+                        <span class="day-year">2026</span>
+                    </div>
+                    <h3 class="day-title">Baraat Preparations</h3>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">6:00 PM</span>
+                            <h4>GhudChadhi Ceremony</h4>
+                            <p>The groom's grand horse-riding ceremony</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 3 -->
+            <div class="day-block" data-animate="scale-up" data-animate-delay="1">
+                <div class="day-header">
+                    <div class="day-date-badge highlight">
+                        <span class="day-num">06</span>
+                        <span class="day-month">July</span>
+                        <span class="day-year">2026</span>
+                    </div>
+                    <h3 class="day-title">The Grand Wedding</h3>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">7:00 PM</span>
+                            <h4>Ring Ceremony</h4>
+                            <p>Exchange of rings & engagement</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">10:00 PM</span>
+                            <h4>Varmala</h4>
+                            <p>The sacred garland exchange ceremony</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">2:00 — 3:00 AM</span>
+                            <h4>Feras</h4>
+                            <p>The holy rounds around the sacred fire</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SECTION: VENUE ===== -->
+        <section id="venue" class="section venue-section">
+            <div class="venue-bg-overlay"></div>
+            <h2 class="section-title light" data-animate="fade-down">The Venue</h2>
+            <p class="section-subtitle light" data-animate="fade-up" data-animate-delay="1">Where our forever begins</p>
+            <div class="venue-grid">
+                <!-- 4th July Festivities Venue -->
+                <div class="venue-card" data-animate="fade-left" data-animate-delay="1">
+                    <div class="venue-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                            <circle cx="12" cy="9" r="2.5"/>
+                        </svg>
+                    </div>
+                    <h3 class="venue-name">Shri Ji Marriage Garden</h3>
+                    <p class="venue-address">Rajgarh, Alwar</p>
+                    <div class="venue-date-info">
+                        <div class="venue-detail">
+                            <span class="venue-detail-label">Date</span>
+                            <span class="venue-detail-value">Saturday, 4th July 2026</span>
+                        </div>
+                        <div class="venue-detail">
+                            <span class="venue-detail-label">Festivities</span>
+                            <span class="venue-detail-value">7:00 AM Onwards</span>
+                        </div>
+                    </div>
+                    <a href="https://maps.google.com/?q=Shri+Ji+Marriage+Garden+Rajgarh+Alwar" target="_blank" class="venue-map-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        View on Map
+                    </a>
+                </div>
+
+                <!-- 6th July Main Wedding Venue -->
+                <div class="venue-card" data-animate="fade-right" data-animate-delay="2">
+                    <div class="venue-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                            <circle cx="12" cy="9" r="2.5"/>
+                        </svg>
+                    </div>
+                    <h3 class="venue-name">Emerald Garden Club</h3>
+                    <p class="venue-address">Ajmer Road, Jaipur</p>
+                    <div class="venue-date-info">
+                        <div class="venue-detail">
+                            <span class="venue-detail-label">Date</span>
+                            <span class="venue-detail-value">Monday, 6th July 2026</span>
+                        </div>
+                        <div class="venue-detail">
+                            <span class="venue-detail-label">Main Event</span>
+                            <span class="venue-detail-value">7:00 PM Onwards</span>
+                        </div>
+                    </div>
+                    <a href="https://maps.google.com/?q=Emerald+Garden+Club+Ajmer+Road+Jaipur" target="_blank" class="venue-map-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        View on Map
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SECTION: FAMILY ===== -->
+        <section id="family" class="section family-section">
+            <div class="section-ornament" data-animate="rotate-in"></div>
+            <h2 class="section-title" data-animate="fade-down">Our Family</h2>
+            <p class="section-subtitle" data-animate="fade-up" data-animate-delay="1">The pillars of our celebration</p>
+
+            <div class="family-grid">
+                <div class="family-card">
+                    <div class="family-card-header">
+                        <span class="family-relation-hindi">चाचा — चाची</span>
+                        <h4 class="family-relation">Chacha — Chachi</h4>
+                    </div>
+                    <div class="family-members">
+                        <p>Rajkumar Saini & Madhu Saini</p>
+                    </div>
+                </div>
+
+                <div class="family-card">
+                    <div class="family-card-header">
+                        <span class="family-relation-hindi">मामा — मामी</span>
+                        <h4 class="family-relation">Mama — Mami</h4>
+                    </div>
+                    <div class="family-members">
+                        <p>Brijesh Saini & Sunita Saini</p>
+                        <p>Sunil Kataria & Anita Kataria</p>
+                        <p>Navneet Kataria & Urmila Kataria</p>
+                    </div>
+                </div>
+
+                <div class="family-card">
+                    <div class="family-card-header">
+                        <span class="family-relation-hindi">बुआ — फूफा</span>
+                        <h4 class="family-relation">Bhua — Fufa</h4>
+                    </div>
+                    <div class="family-members">
+                        <p>Kanta Saini</p>
+                        <p>Kalpana Saini & Ram Khilari Saini</p>
+                        <p>Lalta Saini & Vijay Saini</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== SECTION: FOOTER ===== -->
+        <section id="footer" class="section footer-section">
+            <div class="footer-ornament" data-animate="rotate-in"></div>
+            <div class="footer-content" data-animate="fade-up">
+                <p class="footer-quote">
+                    "Two hearts, one love, forever together"
+                </p>
+                <div class="footer-names">
+                    <span>Sharad</span>
+                    <span class="footer-heart">♥</span>
+                    <span>Sakshi</span>
+                </div>
+                <p class="footer-date">6th July 2026 · Jaipur</p>
+                <div class="footer-divider"></div>
+                <p class="footer-note">
+                    We look forward to celebrating this special occasion with you.<br>
+                    Your presence is the greatest gift of all.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <audio id="bg-music" loop preload="auto">
+        <source src="assets/music/Roodh - Prograstination.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
